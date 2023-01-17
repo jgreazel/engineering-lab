@@ -1,2 +1,5 @@
 # cortar
-^ It's kinda like a code name. Idk I thought Microsoft's "Project Scarlett" was kind of BA 
+Cortar === To cut
+
+## What
+A mobile app (built with React Native) for use by salon professionals to schedule appointments, receive payments, and post reviews
