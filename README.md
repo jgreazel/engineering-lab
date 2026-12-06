@@ -31,7 +31,7 @@ Each folder still has its own README and build files. Run a project from inside 
 
 ## History and attribution
 
-- Commit history comes from the original repositories (`jgreazel/<name>`). `git log -- <folder>` shows when each project was actually written.
+- Commit history comes from the original repositories (`jgreazel/<name>`). Each project arrives through one `Import <name> ...` merge commit. Its original commits, with their real dates, sit on the merge's second parent, so `git log <merge-sha>^2` lists them. The "Commits" view on GitHub also shows them in date order.
 - `ruby-blog` is not imported separately. Its only commit is also the first commit of `fullstack/blog`, so that history is already here.
 - **JavaScript30** began as a fork of [wesbos/JavaScript30](https://github.com/wesbos/JavaScript30). It holds only my own commits (my solutions in each lesson's `index-START.html`), on top of a snapshot of the course's starter and solution files for days 1 to 9. The upstream contributor history, lessons 10 to 30 and the course video files are not included. That course content belongs to Wes Bos and follows the original course's terms, not this repository's license.
 
